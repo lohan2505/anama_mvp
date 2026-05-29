@@ -1,0 +1,6 @@
+{
+  "name": "Anama",
+  "description": "Sistema de Oralidade Ancestral para partilha de saberes, histórias e memórias da comunidade.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
